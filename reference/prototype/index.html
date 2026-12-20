@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Achref portfolio</title>
+    <meta name="author" content="Achref Mehri" />
+    <meta name="copyright" content="© 2027 Achref Mehri" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <script>
+      /* the loading plays when the site opens on the home page */ if (
+        /^(#home|#)?$/.test(location.hash) &&
+        !matchMedia("(prefers-reduced-motion: reduce)").matches
+      ) {
+        document.body.classList.add("load");
+        setTimeout(
+          () => document.body.classList.contains("dealing") || document.body.classList.remove("load"),
+          6000,
+        );
+      }
+    </script>
+    <header>
+      <button id="nav" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="tabs">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 7H19" />
+          <path d="M5 12H19" />
+          <path d="M5 17H14" />
+        </svg></button
+      ><a class="logo" href="#home" aria-label="Achref, home"
+        ><i></i
+        ><svg viewBox="299 294 253 157" aria-hidden="true">
+          <path
+            d="M313.87 388.35C318.01 379.75 330.27 379.75 334.41 388.35C334.41 388.35 345.45 411.30 345.45 411.30C348.67 418.00 358.02 418.51 361.95 412.20C361.95 412.20 349.99 437.04 349.99 437.04C341.68 454.32 317.08 454.32 308.77 437.04C308.77 437.04 300.64 420.17 300.64 420.17C299.98 418.80 299.98 417.20 300.64 415.83C300.64 415.83 313.87 388.35 313.87 388.35Z"
+          />
+          <path
+            d="M357.90 333.90C354.68 327.20 345.33 326.69 341.40 333.00C341.40 333.00 353.30 308.28 353.30 308.28C361.69 290.84 386.53 290.84 394.92 308.28C394.92 308.28 444.50 411.30 444.50 411.30C447.72 418.00 457.07 418.51 461.00 412.20C461.00 412.20 449.10 436.92 449.10 436.92C440.71 454.36 415.87 454.36 407.48 436.92C407.48 436.92 357.90 333.90 357.90 333.90Z"
+          />
+          <path
+            d="M447.90 333.90C444.68 327.20 435.33 326.69 431.40 333.00C431.40 333.00 443.30 308.28 443.30 308.28C451.69 290.84 476.53 290.84 484.92 308.28C484.92 308.28 534.50 411.30 534.50 411.30C537.72 418.00 547.07 418.51 551.00 412.20C551.00 412.20 539.10 436.92 539.10 436.92C530.71 454.36 505.87 454.36 497.48 436.92C497.48 436.92 447.90 333.90 447.90 333.90Z"
+          /></svg
+      ></a>
+      <div class="get" id="get">
+        <button
+          id="getBtn"
+          type="button"
+          aria-label="Resume and code"
+          aria-expanded="false"
+          aria-controls="getMenu"
+        >
+          <span>Resume and code</span
+          ><i aria-hidden="true"
+            ><svg viewBox="0 0 24 24"><path d="M6 18L18 6M8 6H18V16" /></svg
+            ><svg viewBox="0 0 24 24"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+          ><i class="dl" aria-hidden="true"
+            ><svg viewBox="0 0 24 24"><path d="M12 4V15M7 10.5L12 15.5L17 10.5M5 20H19" /></svg
+          ></i>
+        </button>
+        <div id="getMenu">
+          <a id="cv" aria-disabled="true"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 4V15M7 10.5L12 15.5L17 10.5M5 20H19" /></svg
+            ><span><b>Keep my resume</b><small>PDF, coming soon</small></span></a
+          >
+          <a href="https://github.com/ashrefmehri" target="_blank" rel="noopener"
+            ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7L4 12L9 17M15 7L20 12L15 17" /></svg
+            ><span><b>Look inside my code</b><small>github.com/ashrefmehri</small></span></a
+          >
+          <p class="by">© 2027 Achref Mehri<br />Designed and developed by me</p>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section id="hero">
+        <h1 aria-label="Pick a card, any card">
+          <span id="l1" aria-hidden="true">Pick a card,</span
+          ><span class="lc" aria-hidden="true"><b id="l2">any card</b></span>
+        </h1>
+        <p>
+          I’m Achref, and I build fast websites and online stores. Every card here hides a piece of my work.
+        </p>
+        <ul class="links">
+          <li>
+            <a href="https://github.com/ashrefmehri" target="_blank" rel="noopener" aria-label="GitHub"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                /></svg
+              ><span aria-hidden="true">GitHub</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.upwork.com/freelancers/~01856887f78ee46418"
+              target="_blank"
+              rel="noopener"
+              aria-label="Upwork"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"
+                /></svg
+              ><span aria-hidden="true">Upwork</span></a
+            >
+          </li>
+        </ul>
+      </section>
+      <nav id="deck" aria-label="Pages"></nav>
+
+      <div id="tabs" role="navigation" aria-label="Menu"></div>
+      <div id="sheet">
+        <section class="page pg" id="p-work" hidden style="--c: #5c8bd7; --ink: #fff">
+          <div class="pager" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="reel" id="reel" tabindex="0" role="region" aria-label="Four projects, scroll sideways">
+            <article class="proj">
+              <div class="pjx d" style="--i: 0">
+                <h2 tabindex="-1" aria-label="Shasha">
+                  <span aria-hidden="true">Look,</span
+                  ><span class="lc" aria-hidden="true"><b>Shasha</b></span>
+                </h2>
+                <p>
+                  An activewear store you can walk through, from the home page to a demo checkout. The design
+                  is inspired by a Behance concept.
+                </p>
+                <ul>
+                  <li>Online store</li>
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+                <a class="go" href="https://shasha-activewear-v0.vercel.app" target="_blank" rel="noopener"
+                  >Step inside<i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+                ></a>
+              </div>
+              <div class="fan d" style="--i: 0">
+                <span class="sh s2"
+                  ><img src="img/shasha-m2.webp" alt="Shop page on a phone" draggable="false" /></span
+                ><span class="sh s3"
+                  ><img src="img/shasha-m3.webp" alt="Product page on a phone" draggable="false" /></span
+                ><a
+                  class="sh s1"
+                  href="https://shasha-activewear-v0.vercel.app"
+                  target="_blank"
+                  rel="noopener"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img src="img/shasha-m1.webp" alt="Home page on a phone" draggable="false"
+                /></a>
+              </div>
+              <a
+                class="sh big d"
+                style="--i: 0"
+                href="https://shasha-activewear-v0.vercel.app"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+                aria-hidden="true"
+                ><img
+                  src="img/shasha.webp"
+                  width="1280"
+                  height="800"
+                  alt="Home page with three dancers in a bright studio"
+                  draggable="false"
+              /></a>
+              <div class="duo d" style="--i: 1">
+                <span class="sh"
+                  ><img
+                    src="img/shasha-2.webp"
+                    alt="Home page, tennis collection at sunset"
+                    draggable="false" /></span
+                ><span class="sh"
+                  ><img
+                    src="img/shasha-3.webp"
+                    alt="Shop page with four products and filters"
+                    draggable="false"
+                /></span>
+              </div>
+            </article>
+            <article class="proj">
+              <div class="pjx">
+                <h2 aria-label="Kova">
+                  <span aria-hidden="true">Next,</span><span class="lc" aria-hidden="true"><b>Kova</b></span>
+                </h2>
+                <p>
+                  A landing page for a made-up bank for freelancers. Type a payment and watch it split into
+                  three pots.
+                </p>
+                <ul>
+                  <li>Landing page</li>
+                  <li>Next.js</li>
+                  <li>TypeScript</li>
+                  <li>Motion</li>
+                </ul>
+                <a class="go" href="https://kova-fintech-demo.vercel.app" target="_blank" rel="noopener"
+                  >Open the bank<i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+                ></a>
+              </div>
+              <div class="fan">
+                <span class="sh s2"
+                  ><img src="img/kova-m2.webp" alt="Home page on a phone" draggable="false" /></span
+                ><span class="sh s3"
+                  ><img src="img/kova-m3.webp" alt="The tax day section on a phone" draggable="false" /></span
+                ><a
+                  class="sh s1"
+                  href="https://kova-fintech-demo.vercel.app"
+                  target="_blank"
+                  rel="noopener"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img src="img/kova-m1.webp" alt="The app preview on a phone" draggable="false"
+                /></a>
+              </div>
+              <a
+                class="sh big"
+                href="https://kova-fintech-demo.vercel.app"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+                aria-hidden="true"
+                ><img
+                  src="img/kova.webp"
+                  width="1280"
+                  height="800"
+                  alt="Home page with a phone showing three money pots"
+                  draggable="false"
+              /></a>
+              <div class="duo">
+                <span class="sh"
+                  ><img
+                    src="img/kova-2.webp"
+                    alt="The three pots: tax, savings and spending"
+                    draggable="false" /></span
+                ><span class="sh"
+                  ><img src="img/kova-3.webp" alt="The security section" draggable="false"
+                /></span>
+              </div>
+            </article>
+            <article class="proj">
+              <div class="pjx">
+                <h2 aria-label="Green Mobility">
+                  <span aria-hidden="true">Also,</span
+                  ><span class="lc" aria-hidden="true"><b>Green Mobility</b></span>
+                </h2>
+                <p>
+                  Carpooling for students: search a ride, book a seat and see how much CO₂ you saved. Built
+                  without any framework.
+                </p>
+                <ul>
+                  <li>Web app</li>
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                </ul>
+                <a
+                  class="go"
+                  href="https://ashrefmehri.github.io/poly-exm-project-/"
+                  target="_blank"
+                  rel="noopener"
+                  >Take a ride<i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+                ></a>
+              </div>
+              <div class="fan">
+                <span class="sh s2"
+                  ><img src="img/green-m2.webp" alt="Search page on a phone" draggable="false" /></span
+                ><span class="sh s3"
+                  ><img src="img/green-m3.webp" alt="My trips page on a phone" draggable="false" /></span
+                ><a
+                  class="sh s1"
+                  href="https://ashrefmehri.github.io/poly-exm-project-/"
+                  target="_blank"
+                  rel="noopener"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img src="img/green-m1.webp" alt="Home page on a phone" draggable="false"
+                /></a>
+              </div>
+              <a
+                class="sh big"
+                href="https://ashrefmehri.github.io/poly-exm-project-/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+                aria-hidden="true"
+                ><img
+                  src="img/green.webp"
+                  width="1280"
+                  height="800"
+                  alt="Home page in French with a route from Tunis to Mahdia"
+                  draggable="false"
+              /></a>
+              <div class="duo">
+                <span class="sh"
+                  ><img
+                    src="img/green-2.webp"
+                    alt="Search page with filters and rides"
+                    draggable="false" /></span
+                ><span class="sh"
+                  ><img src="img/green-3.webp" alt="My trips page with statistics" draggable="false"
+                /></span>
+              </div>
+            </article>
+            <article class="proj">
+              <div class="pjx">
+                <h2 aria-label="Rasla">
+                  <span aria-hidden="true">Soon,</span><span class="lc" aria-hidden="true"><b>Rasla</b></span>
+                </h2>
+                <p>
+                  An AI that answers customers for shops on Messenger, and turns the chat into an order. I am
+                  still building it.
+                </p>
+                <ul>
+                  <li>AI product</li>
+                  <li>Next.js</li>
+                  <li>PostgreSQL</li>
+                  <li>In progress</li>
+                </ul>
+                <a
+                  class="go"
+                  href="https://github.com/ashrefmehri/rasla-app-v0"
+                  target="_blank"
+                  rel="noopener"
+                  >See the code<i
+                    ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+                ></a>
+              </div>
+              <div class="fan">
+                <span class="sh s2"
+                  ><img src="img/rasla-m2.webp" alt="The three steps on a phone" draggable="false" /></span
+                ><span class="sh s3"
+                  ><img src="img/rasla-m3.webp" alt="The message inbox on a phone" draggable="false" /></span
+                ><a
+                  class="sh s1"
+                  href="https://github.com/ashrefmehri/rasla-app-v0"
+                  target="_blank"
+                  rel="noopener"
+                  tabindex="-1"
+                  aria-hidden="true"
+                  ><img src="img/rasla-m1.webp" alt="Home page on a phone" draggable="false"
+                /></a>
+              </div>
+              <a
+                class="sh big"
+                href="https://github.com/ashrefmehri/rasla-app-v0"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+                aria-hidden="true"
+                ><img
+                  src="img/rasla.webp"
+                  width="1280"
+                  height="800"
+                  alt="Home page in French beside a phone with a customer chat"
+                  draggable="false"
+              /></a>
+              <div class="duo">
+                <span class="sh"
+                  ><img
+                    src="img/rasla-2.webp"
+                    alt="How it works, with the message inbox"
+                    draggable="false" /></span
+                ><span class="sh"
+                  ><img
+                    src="img/rasla-3.webp"
+                    alt="What Rasla does: answers, orders, control"
+                    draggable="false"
+                /></span>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="page pg" id="p-stack" hidden style="--c: #d1757d; --ink: #fff">
+          <div class="head">
+            <h2 tabindex="-1" aria-label="The secret is in the code">
+              <span aria-hidden="true">The secret</span
+              ><span class="lc" aria-hidden="true"><b>is in the code</b></span>
+            </h2>
+            <p>One person for both sides of your site: the button people press and the database behind it.</p>
+          </div>
+          <ol class="lays">
+            <li class="d" style="--i: 0">
+              <span class="mini" aria-hidden="true"><i>1</i></span>
+              <div>
+                <b>The look, what you see</b><small>Next.js, React, TypeScript, Tailwind CSS</small
+                ><a href="https://shasha-activewear-v0.vercel.app" target="_blank" rel="noopener"
+                  >See it in Shasha</a
+                >
+              </div>
+            </li>
+            <li class="d" style="--i: 1">
+              <span class="mini" aria-hidden="true"><i>2</i></span>
+              <div>
+                <b>The engine, what answers</b><small>Node.js, Express, REST APIs</small
+                ><a
+                  href="https://github.com/ashrefmehri/rasla-app-v0/tree/main/app/api"
+                  target="_blank"
+                  rel="noopener"
+                  >See Rasla’s API code</a
+                >
+              </div>
+            </li>
+            <li class="d" style="--i: 2">
+              <span class="mini" aria-hidden="true"><i>3</i></span>
+              <div>
+                <b>The memory, where data stays</b><small>MongoDB, MySQL, PostgreSQL, Firebase</small
+                ><a
+                  href="https://github.com/ashrefmehri/rasla-app-v0/tree/main/db"
+                  target="_blank"
+                  rel="noopener"
+                  >See Rasla’s database code</a
+                >
+              </div>
+            </li>
+            <li class="d" style="--i: 3">
+              <span class="mini" aria-hidden="true"><i>4</i></span>
+              <div>
+                <b>The launch, how it goes live</b><small>Git, GitHub, Vercel</small
+                ><a href="https://kova-fintech-demo.vercel.app" target="_blank" rel="noopener"
+                  >See Kova online</a
+                >
+              </div>
+            </li>
+          </ol>
+        </section>
+        <section class="page pg" id="p-lab" hidden style="--c: #c087ea; --ink: #000">
+          <div class="head">
+            <h2 tabindex="-1" aria-label="I taught a computer to see">
+              <span aria-hidden="true">I taught a</span
+              ><span class="lc" aria-hidden="true"><b>computer to see</b></span>
+            </h2>
+            <p>
+              It looks for diabetic retinopathy, an eye disease. It is a learning prototype, not a medical
+              device. <span class="wd">Move</span><span class="ph">Slide</span> over the drawing to see what
+              it saw.
+            </p>
+          </div>
+          <div class="cap d" style="--i: 0" aria-hidden="true">
+            <span>The photo</span><span>What the AI saw</span>
+          </div>
+          <div class="eye d" id="eye" style="--i: 0; background: var(--c)">
+            <img
+              src="img/eye-r.webp"
+              width="900"
+              height="900"
+              alt="Drawing of the back of an eye with small dark and yellow spots"
+              draggable="false"
+            /><img
+              class="heat"
+              src="img/heat-r.webp"
+              width="900"
+              height="900"
+              alt="The same eye with red areas over the spots, where the model looked"
+              draggable="false"
+            /><i aria-hidden="true"><span>The photo</span><span>What the AI saw</span></i
+            ><input
+              type="range"
+              id="wipe"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Show more of the heat map"
+            />
+          </div>
+          <p class="fct l d" style="--i: 2">
+            <b>0.878</b
+            ><span>How well it agrees with eye doctors on photos it had never seen. 1 is perfect.</span>
+          </p>
+          <p class="fct r d" style="--i: 2">
+            <b>5 grades</b><span>Every photo gets one, from healthy to severe.</span>
+          </p>
+        </section>
+        <section class="page pg" id="p-study" hidden style="--c: #79dc75; --ink: #000">
+          <div class="head">
+            <h2 tabindex="-1" aria-label="Still practising this one">
+              <span aria-hidden="true">Still practising</span
+              ><span class="lc" aria-hidden="true"><b>this one</b></span>
+            </h2>
+            <p>
+              <span class="wd">Twelve weeks of Python in six steps. I started in December 2026.</span
+              ><span class="ph">12 weeks of Python, from December 2026.</span>
+            </p>
+          </div>
+          <ol class="way" id="way">
+            <li aria-current="step">
+              <button type="button">
+                <span>Weeks 1 to 3</span><b>Basics</b
+                ><small
+                  ><em
+                    >I am here. Types, loops, classes and files, then a task manager for the terminal.</em
+                  ></small
+                >
+              </button>
+            </li>
+            <li>
+              <button type="button">
+                <span>Week 4</span><b>FastAPI</b
+                ><small><em>Routes and validation, then an API with a Next.js front.</em></small>
+              </button>
+            </li>
+            <li>
+              <button type="button">
+                <span>Weeks 5 and 6</span><b>Data</b
+                ><small><em>NumPy, Pandas and charts, then a full study of one dataset.</em></small>
+              </button>
+            </li>
+            <li>
+              <button type="button">
+                <span>Weeks 7 and 8</span><b>Machine learning</b
+                ><small><em>scikit-learn and honest testing, then a model that predicts prices.</em></small>
+              </button>
+            </li>
+            <li>
+              <button type="button">
+                <span>Weeks 9 to 11</span><b>PyTorch</b
+                ><small
+                  ><em>Neural networks and computer vision, then a better version of my eye AI.</em></small
+                >
+              </button>
+            </li>
+            <li>
+              <button type="button">
+                <span>Week 12</span><b>Online</b
+                ><small><em>Docker and a clear README, then one AI app, live for everyone.</em></small>
+              </button>
+            </li>
+          </ol>
+          <ol class="steps" id="steps" aria-hidden="true">
+            <li class="d now" style="--i: 0">1</li>
+            <li class="d" style="--i: 1">2</li>
+            <li class="d" style="--i: 2">3</li>
+            <li class="d" style="--i: 3">4</li>
+            <li class="d" style="--i: 4">5</li>
+            <li class="d" style="--i: 5">6</li>
+          </ol>
+        </section>
+        <section class="page pg" id="p-about" hidden style="--c: #e5c442; --ink: #000">
+          <div class="head">
+            <h2 tabindex="-1" aria-label="The hand behind the cards">
+              <span aria-hidden="true">The hand</span
+              ><span class="lc" aria-hidden="true"><b>behind the cards</b></span>
+            </h2>
+            <p>
+              I’m Achref, a software engineering student in Tunisia. I build websites and online stores, and I
+              fix the ones that are broken.
+            </p>
+            <p class="into">What I’m into right now</p>
+            <ul class="tags">
+              <li>Online stores</li>
+              <li>Landing pages</li>
+              <li>AI that reads images</li>
+              <li>Learning Python</li>
+              <li>Clients in Europe and the US East</li>
+            </ul>
+          </div>
+          <a
+            class="ping d"
+            style="--i: 2"
+            href="https://www.upwork.com/freelancers/~01856887f78ee46418"
+            target="_blank"
+            rel="noopener"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"
+              /></svg
+            ><span><small>Open for work</small>Message me on Upwork</span></a
+          >
+          <div class="port d" style="--i: 0">
+            <div class="me" id="me">
+              <svg viewBox="299 294 253 157" aria-hidden="true">
+                <path
+                  d="M313.87 388.35C318.01 379.75 330.27 379.75 334.41 388.35C334.41 388.35 345.45 411.30 345.45 411.30C348.67 418.00 358.02 418.51 361.95 412.20C361.95 412.20 349.99 437.04 349.99 437.04C341.68 454.32 317.08 454.32 308.77 437.04C308.77 437.04 300.64 420.17 300.64 420.17C299.98 418.80 299.98 417.20 300.64 415.83C300.64 415.83 313.87 388.35 313.87 388.35Z"
+                />
+                <path
+                  d="M357.90 333.90C354.68 327.20 345.33 326.69 341.40 333.00C341.40 333.00 353.30 308.28 353.30 308.28C361.69 290.84 386.53 290.84 394.92 308.28C394.92 308.28 444.50 411.30 444.50 411.30C447.72 418.00 457.07 418.51 461.00 412.20C461.00 412.20 449.10 436.92 449.10 436.92C440.71 454.36 415.87 454.36 407.48 436.92C407.48 436.92 357.90 333.90 357.90 333.90Z"
+                />
+                <path
+                  d="M447.90 333.90C444.68 327.20 435.33 326.69 431.40 333.00C431.40 333.00 443.30 308.28 443.30 308.28C451.69 290.84 476.53 290.84 484.92 308.28C484.92 308.28 534.50 411.30 534.50 411.30C537.72 418.00 547.07 418.51 551.00 412.20C551.00 412.20 539.10 436.92 539.10 436.92C530.71 454.36 505.87 454.36 497.48 436.92C497.48 436.92 447.90 333.90 447.90 333.90Z"
+                />
+              </svg>
+            </div>
+            <span class="hey" id="hey" aria-hidden="true">Aslema!</span>
+          </div>
+        </section>
+        <section class="page" id="p-contact" hidden>
+          <div>
+            <h2 tabindex="-1" aria-label="Your turn, what’s the idea?">
+              <span aria-hidden="true">Your turn,</span
+              ><span class="lc" aria-hidden="true"><b>what’s the idea?</b></span>
+            </h2>
+            <p>Two lines are enough. I’ll come back with a plan, a timeline and a fixed price.</p>
+            <fieldset class="pick">
+              <legend>Pick a card</legend>
+              <div class="opts" id="opts"></div>
+            </fieldset>
+          </div>
+          <div class="note">
+            <form class="panel" id="brief">
+              <p class="letter">Hi Achref,<br />I need <span id="need">a website</span>.</p>
+              <div class="write">
+                <label for="idea">Here is the idea</label
+                ><textarea id="idea" placeholder="A shop for my candles, ready before March"></textarea>
+                <p id="sent" role="status">Your message is copied, then you paste it on Upwork.</p>
+              </div>
+              <a
+                id="send"
+                href="https://www.upwork.com/freelancers/~01856887f78ee46418"
+                target="_blank"
+                rel="noopener"
+                ><span>Copy and open Upwork</span
+                ><i aria-hidden="true"
+                  ><svg viewBox="0 0 24 24"><path d="M6 18L18 6M8 6H18V16" /></svg></i
+              ></a>
+            </form>
+          </div>
+          <p class="by">Designed and developed by Achref Mehri © 2027</p>
+        </section>
+      </div>
+    </main>
+    <div id="bar">
+      <a class="main" href="#contact"
+        ><span class="ava"
+          ><svg viewBox="299 294 253 157" aria-hidden="true">
+            <path
+              d="M313.87 388.35C318.01 379.75 330.27 379.75 334.41 388.35C334.41 388.35 345.45 411.30 345.45 411.30C348.67 418.00 358.02 418.51 361.95 412.20C361.95 412.20 349.99 437.04 349.99 437.04C341.68 454.32 317.08 454.32 308.77 437.04C308.77 437.04 300.64 420.17 300.64 420.17C299.98 418.80 299.98 417.20 300.64 415.83C300.64 415.83 313.87 388.35 313.87 388.35Z"
+            />
+            <path
+              d="M357.90 333.90C354.68 327.20 345.33 326.69 341.40 333.00C341.40 333.00 353.30 308.28 353.30 308.28C361.69 290.84 386.53 290.84 394.92 308.28C394.92 308.28 444.50 411.30 444.50 411.30C447.72 418.00 457.07 418.51 461.00 412.20C461.00 412.20 449.10 436.92 449.10 436.92C440.71 454.36 415.87 454.36 407.48 436.92C407.48 436.92 357.90 333.90 357.90 333.90Z"
+            />
+            <path
+              d="M447.90 333.90C444.68 327.20 435.33 326.69 431.40 333.00C431.40 333.00 443.30 308.28 443.30 308.28C451.69 290.84 476.53 290.84 484.92 308.28C484.92 308.28 534.50 411.30 534.50 411.30C537.72 418.00 547.07 418.51 551.00 412.20C551.00 412.20 539.10 436.92 539.10 436.92C530.71 454.36 505.87 454.36 497.48 436.92C497.48 436.92 447.90 333.90 447.90 333.90Z"
+            /></svg></span
+        ><span class="say"><span>Got an idea? Deal me in</span><span id="barMsg" role="status"></span></span
+      ></a>
+      <button class="ic" id="copyLink" type="button" aria-label="Copy my Upwork link">
+        <svg class="ln" viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M9 9H18A2 2 0 0 1 20 11V18A2 2 0 0 1 18 20H11A2 2 0 0 1 9 18ZM15 9V6A2 2 0 0 0 13 4H6A2 2 0 0 0 4 6V13A2 2 0 0 0 6 15H9"
+          />
+        </svg>
+      </button>
+    </div>
+    <div id="end" role="status"></div>
+    <div id="veil" aria-hidden="true">
+      <i></i>
+      <div id="vc"><div id="vi"></div></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
