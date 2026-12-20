@@ -76,7 +76,7 @@ export function Bar({ pathname, color, menu }: Props) {
         </span>
       </Link>
       <button className="ic" id="copyLink" type="button" aria-label={site.labels.copy} onClick={copy}>
-        <Copy className="ln" />
+        <Copy />
       </button>
     </div>
   );

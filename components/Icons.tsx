@@ -1,8 +1,8 @@
 // The small line icons and the two brand marks. Size, stroke and fill come from CSS.
 const icon = (d: string) =>
-  function Icon({ className }: { className?: string }) {
+  function Icon() {
     return (
-      <svg className={className} viewBox="0 0 24 24" aria-hidden="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d={d} />
       </svg>
     );
