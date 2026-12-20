@@ -86,6 +86,10 @@ const shots = (id: string, wide: string[], phone: string[]) => ({
   phone: phone.map((alt, i) => ({ src: `/img/${id}-m${i + 1}.webp`, alt })) as [Shot, Shot, Shot],
 });
 
+/** What Google shows under /websites. */
+export const projectsDescription =
+  "Four projects by Achref Mehri: an online store, a landing page, a carpooling app and an AI product. Three are live.";
+
 export const projects: Project[] = [
   {
     lead: "Look,",
