@@ -9,7 +9,7 @@ export type Stage = {
 };
 
 export type Geometry = { w: number; h: number; slim: boolean; side: boolean; s: number; x: number; y: number; gap: number };
-export type Pose = { transform: string; zIndex: number; opacity: number; front: boolean };
+export type Pose = { transform: string; zIndex: number; opacity: number };
 
 export const isSlim = (w: number) => w < 900;
 
@@ -54,7 +54,6 @@ export function fanPose(g: Geometry, index: number, middle: number): Pose {
     ),
     zIndex: blank ? 1 : g.slim ? 90 - Math.round(a * 10) : OVER[index],
     opacity: g.side && a > 1.4 ? 0 : 1,
-    front: !g.slim || a < 0.5,
   };
 }
 
@@ -65,7 +64,6 @@ export function pilePose(g: Geometry, index: number, opened: number, dy = 0): Po
     transform: cardTransform(g.w / 2, g.y + dy, 0, g.s),
     zIndex: blank ? 0 : index === opened ? 9 : 5 - Math.abs(index - opened),
     opacity: 1,
-    front: index === opened,
   };
 }
 

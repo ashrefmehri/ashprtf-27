@@ -14,17 +14,12 @@ const LAST = study.steps.length - 1;
 export function Steps() {
   const [now, setNow] = useState(study.now);
   const at = useRef(now); // the same number, for the listeners
-  const setDot = useDot();
+  useDot(now);
 
   const go = useCallback((k: number) => {
     at.current = Math.max(0, Math.min(LAST, k));
     setNow(at.current);
   }, []);
-
-  useEffect(() => {
-    setDot(now);
-  }, [now, setDot]);
-  useEffect(() => () => setDot(0), [setDot]);
 
   useEffect(() => {
     let roll = 0;

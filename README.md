@@ -1,44 +1,51 @@
-# Achref's portfolio, starter for Claude Code
+# Achref Mehri, portfolio
 
-## Start
+My portfolio is a fan of five cards. Pick one and it opens into a full page.
 
-1. Unzip, open the folder `achref-portfolio` in VS Code, then in the terminal:
+![The home page: "Pick a card, any card" above five coloured cards in a fan](app/opengraph-image.png)
 
-   ```
-   npm install
-   npx playwright install chromium
-   git init
-   git add .
-   git commit -m "Start"
-   npm run dev
-   ```
-
-2. Open http://localhost:3000: you see plain text. That is normal, the pages are not built yet.
-3. To see the goal, run `npx serve reference/prototype` in a second terminal.
-4. Open Claude Code in VS Code and paste the first prompt of `docs/plan.md`.
-
-## What is inside
-
-| Folder | What it is |
+| Card | What is behind it |
 |---|---|
-| `CLAUDE.md` | The rules. Claude Code reads it at the start of every conversation |
-| `docs/` | The plan, the architecture, the motion and the design decisions |
-| `reference/prototype/` | The working original. The goal |
-| `app/site.css` | The whole look, already here |
-| `content/site.ts` | All words, links and colours |
-| `lib/` | Card positions and timing, checked against the prototype |
-| `scripts/` | Take pictures of both versions so Claude Code can compare them |
-| `.claude/skills/match/` | Type `/match websites` to compare a page and fix it |
+| Websites | Four projects: an online store, a landing page, a carpooling app and an AI product |
+| How it's done | The tools I use, from the interface to the database |
+| AI that sees | An AI that reads eye photos. It is a learning prototype, not a medical device |
+| My next trick | What I am learning now: twelve weeks of Python |
+| Meet the dealer | Who I am |
 
-## Habits that help
+There is also a contact page, where you pick a card and write on it.
 
-- One step, one conversation. Start a new one with `/clear`.
-- Start big steps with `/plan` and read the plan before saying yes.
-- Commit after each step. If a step goes wrong, you can go back.
-- Show problems with a screenshot instead of describing them.
+## Stack
 
-## To fill in
+- **Next.js** (App Router) and **React**: every page is static, with its own address.
+- **TypeScript**
+- **Plain CSS**: no framework and no UI kit.
+- **Web Animations API**: the cards move with the browser's own `element.animate`, without an animation library.
 
-In `content/site.ts`: `PHOTO`, `EMAIL` and the real address of the site.
+The site works with the keyboard and respects the reduced motion setting.
 
-Fonts: Outfit and Instrument Sans, both under the SIL Open Font License.
+## Run it
+
+You need Node.js 20.9 or newer.
+
+```
+git clone https://github.com/ashrefmehri/ashprtf-27.git
+cd ashprtf-27
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000. For the production version, run `npm run build`, then `npm start`.
+
+## Where things are
+
+| Folder | What it holds |
+|---|---|
+| `app/` | The pages and the stylesheet |
+| `components/` | The cards, the menu and the moving parts |
+| `content/site.ts` | Every word, link and colour |
+| `lib/` | Card positions, timing and page transitions |
+| `reference/prototype/` | The first version, in plain HTML, CSS and JavaScript |
+
+## Licence
+
+© 2027 Achref Mehri. All rights reserved. The fonts, Outfit and Instrument Sans, are under the SIL Open Font License.

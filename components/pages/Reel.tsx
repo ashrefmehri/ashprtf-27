@@ -15,12 +15,7 @@ let nudged = false; // the hint on phones plays on the first visit only
 export function Reel({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const [now, setNow] = useState(0);
-  const setDot = useDot();
-
-  useEffect(() => {
-    setDot(now);
-  }, [now, setDot]);
-  useEffect(() => () => setDot(0), [setDot]);
+  useDot(now);
 
   useEffect(() => {
     const reel = ref.current!;

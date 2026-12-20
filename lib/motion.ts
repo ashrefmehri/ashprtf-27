@@ -1,12 +1,10 @@
 // One clock for every sequence, so that a tap can skip it and reduced motion can cancel it.
 export const ease = {
   out: "cubic-bezier(.23,1,.32,1)", // things that arrive
-  inOut: "cubic-bezier(.77,0,.175,1)", // things that move across the screen
   smooth: "cubic-bezier(.65,0,.15,1)", // the page transition
   settle: "cubic-bezier(.6,0,.2,1)", // the pile becoming the fan
   back: "cubic-bezier(.3,1.5,.5,1)", // the white card tilting
   pop: "cubic-bezier(.3,1.35,.5,1)", // the black label landing
-  drawer: "cubic-bezier(.32,.72,0,1)", // the phone menu
 } as const;
 
 export class Clock {
@@ -34,7 +32,7 @@ export class Clock {
   }
 
   /** fill is "both": cancel the animation when the sequence ends, after the final styles are in place. */
-  play(el: Element, keyframes: Keyframe[], duration: number, easing: string = ease.inOut, delay = 0) {
+  play(el: Element, keyframes: Keyframe[], duration: number, easing: string, delay = 0) {
     return el.animate(keyframes, { duration: this.ms(duration), delay: this.still ? 0 : delay * this.pace, easing, fill: "both" });
   }
 

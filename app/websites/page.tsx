@@ -3,11 +3,11 @@ import Image from "next/image";
 import { Arrow } from "@/components/Icons";
 import { Page, Title, nth } from "@/components/Page";
 import { Reel } from "@/components/pages/Reel";
-import { cards, projects, type Project, type Shot } from "@/content/site";
+import { cards, projects, projectsDescription, type Project, type Shot } from "@/content/site";
 
 const card = cards[0];
 
-export const metadata: Metadata = { title: card.nav, description: projects.map((p) => p.name).join(", ") };
+export const metadata: Metadata = { title: card.nav, description: projectsDescription };
 
 export default function Websites() {
   return (
