@@ -271,10 +271,6 @@ header a {
     opacity 0.22s ease,
     transform 0.4s var(--out);
 }
-#hero :is(h1, div) {
-  font-size: clamp(40px, min(7.4vw, 14vh - 18px), 124px);
-  line-height: 1;
-}
 #hero :is(h1, div) > span {
   display: block;
 }
@@ -339,12 +335,6 @@ header a {
     margin-top: var(--tie);
     font-weight: 400;
     font-size: var(--lead);
-  }
-  .links {
-    margin-top: var(--tie);
-  }
-  .links a {
-    height: 44px;
   }
 }
 .open #hero {
@@ -821,20 +811,10 @@ header a {
   margin-top: 20px;
   text-wrap: pretty;
 }
-.panel {
-  background: #fff;
-  border-radius: 28px;
-  padding: clamp(10px, 1.4vw, 20px) clamp(20px, 2.4vw, 36px);
-}
 .big {
   display: block;
   width: clamp(110px, 10.5vw, 156px);
   margin-bottom: clamp(20px, 4vh, 40px);
-}
-@media (max-width: 899px), (max-height: 719px) {
-  .big {
-    display: none;
-  }
 }
 .note {
   font-size: 16px;
@@ -848,9 +828,6 @@ header a {
 .page :is(h1, h2) > span:first-child {
   position: relative;
   z-index: 1;
-}
-.page .lc {
-  margin-top: 0.02em;
 }
 .page .lc b {
   display: inline-block;
@@ -874,13 +851,6 @@ header a {
   display: block;
   padding: 0;
   overflow: hidden;
-}
-.pg ul,
-.pg ol,
-.pg dl {
-  list-style: none;
-  margin: 0;
-  padding: 0;
 }
 .pg .head {
   text-align: center;
@@ -936,9 +906,6 @@ header a {
     margin-left: 0.22em;
   }
   /* 1. projects: one after the other, sideways */
-  #p-work {
-    padding: 0;
-  }
   .reel {
     position: absolute;
     inset: 0;
@@ -1398,10 +1365,6 @@ header a {
   font-size: 13px;
   color: #5c656d;
 }
-.ping:focus-visible {
-  outline: 3px solid #000;
-  outline-offset: 4px;
-}
 @media (hover: hover) {
   .ping:hover {
     background: #000;
@@ -1486,10 +1449,6 @@ header a {
     right: calc(var(--edge) + 1vw);
     text-align: right;
   }
-  #p-study {
-    align-items: start;
-    padding-top: calc(var(--air) + 1vh);
-  }
   .steps {
     position: absolute;
     left: var(--edge);
@@ -1499,9 +1458,6 @@ header a {
   }
   .steps li {
     height: calc(8vh + var(--i) * 3.7vh);
-  }
-  #p-about .head {
-    padding-top: clamp(40px, 10.5vh, 130px);
   }
   #p-about .head > p:first-of-type {
     max-width: 52ch;
@@ -1718,12 +1674,6 @@ header a {
     transform 0.3s var(--out),
     opacity 0.16s ease,
     visibility 0s 0.3s;
-}
-.page {
-  padding-bottom: 112px;
-}
-#p-contact {
-  padding: 0 var(--edge) 5vh;
 }
 /* pick a card, then write on it */
 .pick {
@@ -2243,9 +2193,6 @@ header a {
     display: none;
   }
   @media (max-height: 719px) {
-    .way {
-      margin: 18px auto 14px !important;
-    }
     .way button {
       padding-bottom: 11px !important;
     }
@@ -2487,13 +2434,6 @@ header a {
   .mini > i {
     font-size: 23px;
   }
-  .lays small {
-    font-size: 16px;
-  }
-  .lays b {
-    font-size: 18px;
-    margin: 0 0 3px;
-  }
   .lays a {
     display: inline-block;
     padding: 10px 0;
@@ -2543,9 +2483,6 @@ header a {
     display: flex;
     flex-direction: column;
     padding-bottom: 0;
-  }
-  #p-study .head {
-    width: 100%;
   }
   .way {
     width: 100%;
@@ -2638,9 +2575,6 @@ header a {
   #p-contact .lc b {
     transform-origin: 50%;
   }
-  #p-contact .lc b {
-    transform-origin: 50%;
-  }
   .pick legend {
     position: absolute;
     width: 1px;
@@ -2714,9 +2648,6 @@ header a {
   }
   #hero p {
     font-size: 16px;
-  }
-  .links {
-    margin-top: 10px;
   }
   .links a {
     height: 40px;
